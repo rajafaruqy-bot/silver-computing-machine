@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Bags | Your Shine</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&amp;family=Hanken+Grotesk:wght@400;500&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "outline-variant": "#c4c7c7",
+                    "on-background": "#1c1b1b",
+                    "surface-dim": "#ddd9d8",
+                    "on-surface-variant": "#444748",
+                    "primary-container": "#1c1b1b",
+                    "inverse-on-surface": "#f4f0ef",
+                    "inverse-surface": "#313030",
+                    "background": "#fdf8f8",
+                    "secondary-container": "#e1dfdf",
+                    "on-primary-container": "#858383",
+                    "on-tertiary-container": "#838484",
+                    "tertiary-fixed": "#e2e2e2",
+                    "on-primary-fixed-variant": "#474646",
+                    "surface-container": "#f1edec",
+                    "on-secondary-container": "#626262",
+                    "on-error-container": "#93000a",
+                    "on-tertiary-fixed": "#1a1c1c",
+                    "error": "#ba1a1a",
+                    "tertiary": "#000000",
+                    "surface-container-high": "#ebe7e6",
+                    "primary-fixed": "#e5e2e1",
+                    "tertiary-container": "#1a1c1c",
+                    "surface-container-low": "#f7f3f2",
+                    "inverse-primary": "#c8c6c5",
+                    "on-error": "#ffffff",
+                    "secondary-fixed-dim": "#c7c6c6",
+                    "on-secondary-fixed": "#1b1c1c",
+                    "surface-variant": "#e5e2e1",
+                    "primary": "#000000",
+                    "primary-fixed-dim": "#c8c6c5",
+                    "outline": "#747878",
+                    "surface-bright": "#fdf8f8",
+                    "surface": "#fdf8f8",
+                    "on-surface": "#1c1b1b",
+                    "on-secondary-fixed-variant": "#464747",
+                    "on-tertiary-fixed-variant": "#454747",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-highest": "#e5e2e1",
+                    "tertiary-fixed-dim": "#c6c6c6",
+                    "on-primary-fixed": "#1c1b1b",
+                    "secondary": "#5e5e5e",
+                    "on-primary": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "surface-tint": "#5f5e5e",
+                    "on-secondary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "secondary-fixed": "#e4e2e2"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-desktop": "64px",
+                    "gutter": "24px",
+                    "margin-mobile": "20px",
+                    "unit": "4px",
+                    "section-gap": "120px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Syne"],
+                    "label-dot": ["JetBrains Mono"],
+                    "display-xl-mobile": ["Syne"],
+                    "label-mono": ["JetBrains Mono"],
+                    "headline-lg": ["Syne"],
+                    "display-xl": ["Syne"],
+                    "body-lg": ["Hanken Grotesk"],
+                    "body-md": ["Hanken Grotesk"]
+            },
+            "fontSize": {
+                    "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                    "label-dot": ["10px", {"lineHeight": "1.0", "fontWeight": "400"}],
+                    "display-xl-mobile": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "label-mono": ["11px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "500"}],
+                    "headline-lg": ["40px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "display-xl": ["80px", {"lineHeight": "1.0", "letterSpacing": "-0.04em", "fontWeight": "800"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "body-md": ["15px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #fdf8f8;
+            color: #1c1b1b;
+            overflow-x: hidden;
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .crosshair::before, .crosshair::after {
+            content: '';
+            position: absolute;
+            background: #c4c7c7;
+        }
+        .crosshair-h::before { width: 20px; height: 1px; left: -10px; top: 50%; }
+        .crosshair-v::after { width: 1px; height: 20px; left: 50%; top: -10px; }
+
+        .image-hover-zoom {
+            overflow: hidden;
+        }
+        .image-hover-zoom img {
+            transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .image-hover-zoom:hover img {
+            transform: scale(1.08);
+        }
+
+        .reveal-on-scroll {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal-on-scroll.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .scroll-progress-bar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 2px;
+            background: #000000;
+            width: 0%;
+            z-index: 100;
+            transition: width 0.1s linear;
+        }
+    </style>
+</head>
+<body class="font-body-md selection:bg-primary selection:text-on-primary">
+<div class="scroll-progress-bar" id="progressBar"></div>
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/60 backdrop-blur-xl border-b border-outline-variant/30 flex justify-between items-center px-margin-desktop py-4 w-full">
+<div class="font-headline-md text-headline-md font-bold tracking-tighter text-primary">Your Shine</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary transition-colors duration-400" href="#">Home</a>
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary transition-colors duration-400" href="#">Fashion</a>
+<a class="font-label-mono text-label-mono text-primary border-b border-primary pb-1" href="#">Bags</a>
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary transition-colors duration-400" href="#">Shoes</a>
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary transition-colors duration-400" href="#">Jewelry</a>
+</div>
+<div class="flex items-center gap-6">
+<button class="hover:scale-95 transition-transform duration-400 ease-out">
+<span class="material-symbols-outlined text-primary" data-icon="shopping_bag">shopping_bag</span>
+</button>
+<div class="hidden lg:flex gap-4">
+<span class="font-label-mono text-label-mono uppercase tracking-widest text-on-surface-variant/50">TikTok Shop</span>
+<span class="font-label-mono text-label-mono uppercase tracking-widest text-on-surface-variant/50">Shopee</span>
+</div>
+</div>
+</nav>
+<!-- Header Section -->
+<header class="pt-48 pb-20 px-margin-desktop relative">
+<div class="absolute top-48 left-margin-desktop -translate-x-1/2 -translate-y-1/2 opacity-20 hidden md:block">
+<div class="w-12 h-12 border border-outline relative crosshair crosshair-h crosshair-v"></div>
+</div>
+<div class="max-w-screen-xl mx-auto flex flex-col md:flex-row md:items-end justify-between gap-8">
+<div class="reveal-on-scroll">
+<span class="font-label-mono text-label-mono text-primary/40 mb-4 block tracking-[0.3em]">COLLECTION_2024</span>
+<h1 class="font-display-xl text-display-xl leading-none uppercase">Bags</h1>
+</div>
+<div class="reveal-on-scroll max-w-sm">
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                    Architectural silhouettes designed for the modern nomad. Our bag collection merges structural precision with high-luxury materials.
+                </p>
+<div class="mt-6 flex gap-4 items-center">
+<span class="w-8 h-[1px] bg-primary"></span>
+<span class="font-label-mono text-[10px] tracking-widest uppercase">48.8566° N, 2.3522° E</span>
+</div>
+</div>
+</div>
+</header>
+<!-- Filter & Precision HUD -->
+<section class="px-margin-desktop mb-24 reveal-on-scroll">
+<div class="border-t border-b border-outline-variant/30 py-6 flex justify-between items-center max-w-screen-xl mx-auto">
+<div class="flex gap-12">
+<button class="font-label-mono text-label-mono flex items-center gap-2 hover:opacity-60 transition-opacity">
+                    FILTER <span class="material-symbols-outlined text-sm" data-icon="expand_more">expand_more</span>
+</button>
+<button class="font-label-mono text-label-mono flex items-center gap-2 hover:opacity-60 transition-opacity">
+                    SORT BY <span class="material-symbols-outlined text-sm" data-icon="expand_more">expand_more</span>
+</button>
+</div>
+<div class="hidden sm:block font-label-mono text-label-mono text-on-surface-variant/40">
+                DISPLAYING [06 / 24] ARCHIVE_ITEMS
+            </div>
+</div>
+</section>
+<!-- Product Grid -->
+<main class="px-margin-desktop mb-section-gap">
+<div class="max-w-screen-xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-gutter gap-y-24" id="productGrid">
+<!-- Item 1 -->
+<div class="flex flex-col group reveal-on-scroll">
+<div class="relative aspect-[3/4] bg-surface-container-low mb-6 image-hover-zoom border border-outline-variant/20">
+<img class="w-full h-full object-cover" data-alt="A minimalist architectural handbag with sharp edges and a matte black finish, photographed in high-key editorial lighting against a clinical white background. The bag features a subtle silver metallic clasp and a structured geometric silhouette, embodying post-luxury aesthetics and futuristic precision." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHhHd82lRT3J0iHS-AShdcSa7h26k_jcrVvlZrxftSVz2U-IGlT6MQOaeL5_Rb1m_EPn6rYYnSOcDja8_0gRt9JEtLQVDxOr2-jZq15bUzcoyOvmx05DYqlzOCEB3t2I_4E2wXFBcfCS7kkUdwcwpyNlk3o5C18qtlbDPGnSFT_B-v5iB4wRoXvNqs_j-weJLdRcWdmOV0tS9rAcjt-_561R2UQvb2lmp3hVocMiBEh51XmcxVKngB"/>
+<button class="absolute top-4 right-4 w-10 h-10 bg-white/80 backdrop-blur flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="add">add</span>
+</button>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline-md text-headline-md text-[18px] mb-1">MONOLITH TOTE</h3>
+<p class="font-label-mono text-label-mono text-on-surface-variant">MATTE_NERO / 001</p>
+</div>
+<div class="font-label-mono text-label-mono font-bold">$1,240</div>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="flex flex-col group reveal-on-scroll" style="transition-delay: 100ms;">
+<div class="relative aspect-[3/4] bg-surface-container-low mb-6 image-hover-zoom border border-outline-variant/20">
+<img class="w-full h-full object-cover" data-alt="A sleek white leather sculptural shoulder bag with a unique asymmetrical handle, displayed in a bright minimalist studio. The lighting is soft and diffused, highlighting the smooth texture and clean lines of the design. The aesthetic is avant-garde and editorial, focusing on form and negative space." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7TCsmEFKVEz5l4pUOFkTI4qeSR4mPce6i2HJBFm0wDzKX5u2EmdpHIIeDjuBKjGVqqrcLZilRokfDxiINn-upoEkfSXemVi7pwlwbryUJE-5V6asfLx5GSoVAqEon7kNUJiAk_mpK1CLMpbe6jXiCintEKkhID4ryYoYeY5XXMp33l0jv9oQmyTXEwGC_ZeWESdhJZVR0QJy_p1g45tUbfLVxjBODeYHA3ljOKHqT8qjum3iDEUx6"/>
+<button class="absolute top-4 right-4 w-10 h-10 bg-white/80 backdrop-blur flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="add">add</span>
+</button>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline-md text-headline-md text-[18px] mb-1">ORBIT CLUTCH</h3>
+<p class="font-label-mono text-label-mono text-on-surface-variant">BONE_WHITE / 002</p>
+</div>
+<div class="font-label-mono text-label-mono font-bold">$890</div>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="flex flex-col group reveal-on-scroll" style="transition-delay: 200ms;">
+<div class="relative aspect-[3/4] bg-surface-container-low mb-6 image-hover-zoom border border-outline-variant/20">
+<img class="w-full h-full object-cover" data-alt="A transparent acrylic and silver metallic briefcase-style bag featuring internal modular compartments. The photo is taken from a low angle to emphasize its architectural scale. The environment is a futuristic white space with subtle glowing grid lines on the floor, creating a tech-luxury atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1wuv0oLuL8V9XdthL1ZyKmu8K17kLppjSGtflHK6owjr8e2Mx0fDJHY4x6lF2TYrmiJUS_K9vMYNIKUoDxya-6i9vX9xe5iGcGWceAC2n8wNEqFEIbV86SDxPEYQcHPc30-IiN6oZRy5XwwvL9MZ9L5mZq853X_ZE5D6gr_djAM3HIOlME1TCIEY1Kty98KTUe1UfeBu8Aw_heFE6JZKK6IxbqOJJwjIa6tEsNbZMYZRK7kUoNcCO"/>
+<button class="absolute top-4 right-4 w-10 h-10 bg-white/80 backdrop-blur flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="add">add</span>
+</button>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline-md text-headline-md text-[18px] mb-1">CORE BRIEFCASE</h3>
+<p class="font-label-mono text-label-mono text-on-surface-variant">STEEL_SILVER / 003</p>
+</div>
+<div class="font-label-mono text-label-mono font-bold">$1,650</div>
+</div>
+</div>
+<!-- Item 4 -->
+<div class="flex flex-col group reveal-on-scroll">
+<div class="relative aspect-[3/4] bg-surface-container-low mb-6 image-hover-zoom border border-outline-variant/20">
+<img class="w-full h-full object-cover" data-alt="A micro bucket bag crafted from laser-cut deep charcoal leather, revealing a complex geometric pattern. Set against an off-white background with sharp shadows that define its intricate texture. The aesthetic is quietly technical, blending artisan craftsmanship with futuristic design principles." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAcUBdEwp9L4ftFrbobGoJSCxk_GDv_fAgJRygBPjm5LD6qkf7AyKyT4_YBfyGTTFZDcIcH3fZKgr0KRKG8B6jWOumgfWXwnDDvFbiLWsWN9H4JXn8JCddAeki0VHr9u_sgAsOH6Dqw09bq_JfZorC0ODLnxA37P8UWLLLMdd6MwcHKl1FQ1Khy-muEmAGfcrrDFnM2Wk3LW_ccQcbg1M9IPZuKP0uLwToBEoTVD6bEAOtZ0KO3PTPh"/>
+<button class="absolute top-4 right-4 w-10 h-10 bg-white/80 backdrop-blur flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="add">add</span>
+</button>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline-md text-headline-md text-[18px] mb-1">MATRIX BUCKET</h3>
+<p class="font-label-mono text-label-mono text-on-surface-variant">CHARCOAL / 004</p>
+</div>
+<div class="font-label-mono text-label-mono font-bold">$720</div>
+</div>
+</div>
+<!-- Item 5 -->
+<div class="flex flex-col group reveal-on-scroll" style="transition-delay: 100ms;">
+<div class="relative aspect-[3/4] bg-surface-container-low mb-6 image-hover-zoom border border-outline-variant/20">
+<img class="w-full h-full object-cover" data-alt="A large oversized weekend bag made of high-gloss technical nylon in a pale grey hue. It features oversized chrome hardware and an adjustable industrial-style strap. The studio environment is bright and expansive, using high-key lighting to emphasize the reflective surfaces and sophisticated material quality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8CBSvH1qahEZVOR7looplo3iNVhmfTyPq7utvULER1hh941zT_IuymG1WxscTQ9Lk6toezgjHeK2HH9rMZ2A46dchSqnK7pRKbQeysNGoeLzHhJkGNMj0XaeEwEJHBFOJBqvKwzD84qxXS8_V70CA0_LbbKfNlTZGeBvPzeBc38PIYXCRJIphN_PWw-7zBXVhEKvxPsBA-ViWCPAevkjW0gttySA7lcLxxdU0A2o6LZYoAf1_USJ1"/>
+<button class="absolute top-4 right-4 w-10 h-10 bg-white/80 backdrop-blur flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="add">add</span>
+</button>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline-md text-headline-md text-[18px] mb-1">DRIFT WEEKENDER</h3>
+<p class="font-label-mono text-label-mono text-on-surface-variant">TECH_GREY / 005</p>
+</div>
+<div class="font-label-mono text-label-mono font-bold">$1,400</div>
+</div>
+</div>
+<!-- Item 6 -->
+<div class="flex flex-col group reveal-on-scroll" style="transition-delay: 200ms;">
+<div class="relative aspect-[3/4] bg-surface-container-low mb-6 image-hover-zoom border border-outline-variant/20">
+<img class="w-full h-full object-cover" data-alt="A minimalist cross-body bag with a sleek triangular profile and an invisible magnetic closure. The leather is a rich dark espresso color with a subtle sheen. Photographed in an editorial style with dramatic top-down lighting that creates sharp lines and emphasizes the sculptural form." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8BvKq7dwV9to1ycbEV17FxocGkugF1HWUHs2W0Zg77xfRwg4_xq3exivY_zUtqiL8pD_2rGXy3wJ3w7PwKYIJdHOem0WFjQUvFA1Q2As_8-R62t-yIupd3GTwDY-UUuMk8M3jKBvqRNnNw-HdBY21WUPSO8K4qofqHuXspI1eiqdp67RoPoZ6QfWV7fMQY0_GmpDktnKRK2WyYsuUX48D2e8m6fbtX1XXODrMZ5X7s5AiQKLOvwap"/>
+<button class="absolute top-4 right-4 w-10 h-10 bg-white/80 backdrop-blur flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="add">add</span>
+</button>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline-md text-headline-md text-[18px] mb-1">DELTA CROSSBODY</h3>
+<p class="font-label-mono text-label-mono text-on-surface-variant">ESPRESSO / 006</p>
+</div>
+<div class="font-label-mono text-label-mono font-bold">$680</div>
+</div>
+</div>
+</div>
+<!-- Load More -->
+<div class="mt-32 flex flex-col items-center reveal-on-scroll">
+<button class="group flex flex-col items-center gap-4 transition-all duration-400 active:scale-95" id="loadMoreBtn">
+<span class="font-label-mono text-label-mono tracking-[0.4em] uppercase group-hover:text-primary/60 transition-colors">LOAD_MORE_ARCHIVE</span>
+<div class="w-[1px] h-20 bg-primary/20 relative overflow-hidden">
+<div class="absolute top-0 left-0 w-full h-full bg-primary -translate-y-full group-hover:translate-y-0 transition-transform duration-700 ease-in-out"></div>
+</div>
+</button>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-section-gap border-t border-outline/20 bg-tertiary dark:bg-on-tertiary-fixed">
+<div class="flex flex-col md:flex-row justify-between items-start px-margin-desktop py-section-gap max-w-full">
+<div class="mb-12 md:mb-0">
+<div class="font-headline-md text-headline-md font-black text-on-tertiary mb-6">Your Shine</div>
+<div class="flex flex-col gap-4">
+<a class="font-body-lg text-body-lg text-on-tertiary/60 hover:text-on-tertiary transition-colors duration-400" href="#">Newsletter</a>
+<a class="font-body-lg text-body-lg text-on-tertiary/60 hover:text-on-tertiary transition-colors duration-400" href="#">Privacy</a>
+<a class="font-body-lg text-body-lg text-on-tertiary/60 hover:text-on-tertiary transition-colors duration-400" href="#">Terms</a>
+<a class="font-body-lg text-body-lg text-on-tertiary/60 hover:text-on-tertiary transition-colors duration-400" href="#">Collections</a>
+</div>
+</div>
+<div class="w-full md:w-auto text-left md:text-right flex flex-col justify-between h-full">
+<div class="font-label-mono text-label-mono text-on-tertiary/40 mb-20">
+<span class="block">ESTABLISHED.2024</span>
+<span class="block">REDEFINING_LUXURY_PRECISION</span>
+</div>
+<div class="font-body-lg text-body-lg text-on-tertiary/60">
+                    © 2024 Your Shine. All Rights Reserved.
+                </div>
+</div>
+</div>
+</footer>
+<script>
+        // Scroll Progress Bar
+        window.addEventListener('scroll', () => {
+            const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrolled = (winScroll / height) * 100;
+            document.getElementById("progressBar").style.width = scrolled + "%";
+        });
+
+        // Intersection Observer for reveal animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal-on-scroll').forEach(el => observer.observe(el));
+
+        // Load More Mock Interaction
+        const loadMoreBtn = document.getElementById('loadMoreBtn');
+        const productGrid = document.getElementById('productGrid');
+
+        loadMoreBtn.addEventListener('click', () => {
+            loadMoreBtn.classList.add('opacity-40', 'pointer-events-none');
+            
+            // Simulate API load
+            setTimeout(() => {
+                const dummyProduct = `
+                    <div class="flex flex-col group reveal-on-scroll visible">
+                        <div class="relative aspect-[3/4] bg-surface-container-low mb-6 image-hover-zoom border border-outline-variant/20">
+                            <img src="placeholder" data-alt="A minimalist techwear-inspired backpack in matte black nylon with magnetic Fidlock buckles and integrated LED piping. The lighting is low-key and dramatic, emphasizing the textural contrast between the technical fabric and polished hardware. High-end editorial photography style." class="w-full h-full object-cover">
+                            <button class="absolute top-4 right-4 w-10 h-10 bg-white/80 backdrop-blur flex items-center justify-center">
+                                <span class="material-symbols-outlined text-primary text-lg" data-icon="add">add</span>
+                            </button>
+                        </div>
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h3 class="font-headline-md text-headline-md text-[18px] mb-1">EXO PACK</h3>
+                                <p class="font-label-mono text-label-mono text-on-surface-variant">VOID_BLACK / 007</p>
+                            </div>
+                            <div class="font-label-mono text-label-mono font-bold">$1,100</div>
+                        </div>
+                    </div>
+                `;
+                productGrid.insertAdjacentHTML('beforeend', dummyProduct);
+                loadMoreBtn.classList.remove('opacity-40', 'pointer-events-none');
+                
+                // Re-trigger observer for new elements (not strictly needed with 'visible' class but good practice)
+                document.querySelectorAll('.reveal-on-scroll:not(.visible)').forEach(el => observer.observe(el));
+            }, 800);
+        });
+
+        // Mouse move parallax for HUD marks (subtle micro-interaction)
+        document.addEventListener('mousemove', (e) => {
+            const crosshair = document.querySelector('.crosshair');
+            if(crosshair) {
+                const x = (e.clientX - window.innerWidth / 2) / 100;
+                const y = (e.clientY - window.innerHeight / 2) / 100;
+                crosshair.style.transform = `translate(${x}px, ${y}px)`;
+            }
+        });
+    </script>
+</body></html>

@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Your Shine | Editorial Fashion Discovery</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&amp;family=Hanken+Grotesk:wght@400;500&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "outline-variant": "#c4c7c7",
+                    "on-background": "#1c1b1b",
+                    "surface-dim": "#ddd9d8",
+                    "on-surface-variant": "#444748",
+                    "primary-container": "#1c1b1b",
+                    "inverse-on-surface": "#f4f0ef",
+                    "inverse-surface": "#313030",
+                    "background": "#fdf8f8",
+                    "secondary-container": "#e1dfdf",
+                    "on-primary-container": "#858383",
+                    "on-tertiary-container": "#838484",
+                    "tertiary-fixed": "#e2e2e2",
+                    "on-primary-fixed-variant": "#474646",
+                    "surface-container": "#f1edec",
+                    "on-secondary-container": "#626262",
+                    "on-error-container": "#93000a",
+                    "on-tertiary-fixed": "#1a1c1c",
+                    "error": "#ba1a1a",
+                    "tertiary": "#000000",
+                    "surface-container-high": "#ebe7e6",
+                    "primary-fixed": "#e5e2e1",
+                    "tertiary-container": "#1a1c1c",
+                    "surface-container-low": "#f7f3f2",
+                    "inverse-primary": "#c8c6c5",
+                    "on-error": "#ffffff",
+                    "secondary-fixed-dim": "#c7c6c6",
+                    "on-secondary-fixed": "#1b1c1c",
+                    "surface-variant": "#e5e2e1",
+                    "primary": "#000000",
+                    "primary-fixed-dim": "#c8c6c5",
+                    "outline": "#747878",
+                    "surface-bright": "#fdf8f8",
+                    "surface": "#fdf8f8",
+                    "on-surface": "#1c1b1b",
+                    "on-secondary-fixed-variant": "#464747",
+                    "on-tertiary-fixed-variant": "#454747",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-highest": "#e5e2e1",
+                    "tertiary-fixed-dim": "#c6c6c6",
+                    "on-primary-fixed": "#1c1b1b",
+                    "secondary": "#5e5e5e",
+                    "on-primary": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "surface-tint": "#5f5e5e",
+                    "on-secondary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "secondary-fixed": "#e4e2e2"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-desktop": "64px",
+                    "gutter": "24px",
+                    "margin-mobile": "20px",
+                    "unit": "4px",
+                    "section-gap": "120px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Syne"],
+                    "label-dot": ["JetBrains Mono"],
+                    "display-xl-mobile": ["Syne"],
+                    "label-mono": ["JetBrains Mono"],
+                    "headline-lg": ["Syne"],
+                    "display-xl": ["Syne"],
+                    "body-lg": ["Hanken Grotesk"],
+                    "body-md": ["Hanken Grotesk"]
+            },
+            "fontSize": {
+                    "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                    "label-dot": ["10px", {"lineHeight": "1.0", "fontWeight": "400"}],
+                    "display-xl-mobile": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "label-mono": ["11px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "500"}],
+                    "headline-lg": ["40px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "display-xl": ["80px", {"lineHeight": "1.0", "letterSpacing": "-0.04em", "fontWeight": "800"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "body-md": ["15px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .fade-up { opacity: 0; transform: translateY(30px); transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1); }
+        .fade-up.visible { opacity: 1; transform: translateY(0); }
+        .horizontal-scroll::-webkit-scrollbar { display: none; }
+        .horizontal-scroll { -ms-overflow-style: none; scrollbar-width: none; }
+        
+        .corner-bracket::before { content: ''; position: absolute; top: -2px; left: -2px; width: 12px; height: 12px; border-top: 1px solid currentColor; border-left: 1px solid currentColor; }
+        .corner-bracket::after { content: ''; position: absolute; bottom: -2px; right: -2px; width: 12px; height: 12px; border-bottom: 1px solid currentColor; border-right: 1px solid currentColor; }
+        
+        @keyframes scroll-bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(10px); } }
+        .animate-scroll { animation: scroll-bounce 2s infinite; }
+        
+        .glass-nav { backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary selection:text-on-primary overflow-x-hidden">
+<!-- TopNavBar (Shared Component Shell) -->
+<nav class="fixed top-0 w-full z-50 glass-nav border-b border-outline-variant/30 px-margin-desktop py-4 flex justify-between items-center transition-all duration-500" id="main-nav">
+<div class="font-headline-md text-headline-md font-bold tracking-tighter text-primary dark:text-on-primary-fixed">Your Shine</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-label-mono text-label-mono text-primary dark:text-on-primary-fixed border-b border-primary dark:border-on-primary-fixed pb-1" href="#">Home</a>
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary transition-colors duration-400" href="#">Fashion</a>
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary transition-colors duration-400" href="#">Bags</a>
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary transition-colors duration-400" href="#">Shoes</a>
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary transition-colors duration-400" href="#">Jewelry</a>
+</div>
+<div class="flex items-center gap-6">
+<span class="material-symbols-outlined text-primary cursor-pointer hover:scale-95 transition-transform">shopping_bag</span>
+<div class="hidden lg:flex items-center gap-4">
+<span class="font-label-mono text-[10px] tracking-widest uppercase opacity-40">Partners</span>
+<a class="font-label-mono text-label-mono hover:underline" href="#">TikTok Shop</a>
+<a class="font-label-mono text-label-mono hover:underline" href="#">Shopee</a>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative h-screen w-full flex items-center overflow-hidden">
+<!-- Hero Background -->
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-black/20 z-10"></div>
+<img class="w-full h-full object-cover" data-alt="A cinematic, high-fashion landscape editorial featuring a solitary model in avant-garde draped clothing standing on a minimalist white dune under a pale, ethereal sky. The lighting is soft and diffused, creating a serene, high-end magazine aesthetic. The color palette is dominated by neutral tones, off-whites, and deep blacks, emphasizing texture and form in a post-luxury visual style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2RGUDL5Jq7O6X3bR6AVuagjdSObHGonKWkG0BZ9oWxJ2z4GAHm2xvHbrQWbrQ1Lc_UDr7kv7gOqFVAtcGmKbJlWArILmt-aOszYbjYq78_Vx4FTUNwzvHV3uRklgDOtTGn3qB6CTKNhw1GmzIvT3H4KW_J6xyaB416bO3CwXTVKONDVwrGqXUe0UyCAeKQM1S3LA8sNfA4pU6PtUNEByrjgPdVn7zd-QRXYNxk7SU8me1Vu55AD4v"/>
+</div>
+<!-- Animation Overlays -->
+<!-- STITCH_THREEJS_START:ANIMATION_3 class="absolute inset-0 w-full h-full z-10 opacity-30 pointer-events-none" -->
+<div class="absolute inset-0 w-full h-full z-10 opacity-30 pointer-events-none" style="display:block;">
+<script src="https://ajax.googleapis.com/ajax/libs/threejs/r125/three.min.js"></script>
+<div id="threejs-container-ANIMATION_3" style="width:100%;height:100%"></div>
+<script>
+(function() {
+  const container = document.getElementById('threejs-container-ANIMATION_3');
+  const devicePixelRatio = window.devicePixelRatio || 1;
+  const width = container.clientWidth || window.innerWidth;
+const height = container.clientHeight || window.innerHeight;
+
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(75, width / height, 0.1, 1000);
+const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true });
+
+renderer.setSize(width, height);
+renderer.setPixelRatio(window.devicePixelRatio);
+container.appendChild(renderer.domElement);
+
+// Create a subtle 3D floating ring (orbit line)
+const geometry = new THREE.TorusGeometry(10, 0.02, 16, 100);
+const material = new THREE.MeshBasicMaterial({ color: 0x666666, transparent: true, opacity: 0.3 });
+const ring = new THREE.Mesh(geometry, material);
+scene.add(ring);
+
+// Tiny "coordinate" dots
+const dotGeo = new THREE.SphereGeometry(0.05, 8, 8);
+const dotMat = new THREE.MeshBasicMaterial({ color: 0x111111 });
+
+for(let i = 0; i < 20; i++) {
+    const dot = new THREE.Mesh(dotGeo, dotMat);
+    dot.position.set(
+        (Math.random() - 0.5) * 20,
+        (Math.random() - 0.5) * 20,
+        (Math.random() - 0.5) * 10
+    );
+    scene.add(dot);
+}
+
+camera.position.z = 15;
+
+function animate() {
+    requestAnimationFrame(animate);
+    ring.rotation.x += 0.002;
+    ring.rotation.y += 0.005;
+    
+    // Gentle floating motion for the dots
+    scene.children.forEach((child, i) => {
+        if(child instanceof THREE.Mesh && child !== ring) {
+            child.position.y += Math.sin(Date.now() * 0.001 + i) * 0.005;
+        }
+    });
+    
+    renderer.render(scene, camera);
+}
+
+window.addEventListener('resize', () => {
+    const w = container.clientWidth || window.innerWidth;
+    const h = container.clientHeight || window.innerHeight;
+    renderer.setSize(w, h);
+    camera.aspect = w / h;
+    camera.updateProjectionMatrix();
+});
+
+animate();
+})();
+</script>
+</div>
+<!-- STITCH_THREEJS_END:ANIMATION_3 -->
+<!-- STITCH_SHADER_START:ANIMATION_2 class="absolute inset-0 w-full h-full z-10 opacity-20 pointer-events-none mix-blend-overlay" -->
+<div class="absolute inset-0 w-full h-full z-10 opacity-20 pointer-events-none mix-blend-overlay" style="display:block;">
+<canvas id="shader-canvas-ANIMATION_2" style="display:block;width:100%;height:100%"></canvas>
+<script>
+(function() {
+  const canvas = document.getElementById('shader-canvas-ANIMATION_2');
+
+  // Sync the WebGL drawing-buffer size with the CSS-driven layout size.
+  // This fires on initial layout and whenever the element is resized.
+  function syncSize() {
+    const w = canvas.clientWidth  || 1280;
+    const h = canvas.clientHeight || 720;
+    if (canvas.width !== w || canvas.height !== h) {
+      canvas.width  = w;
+      canvas.height = h;
+    }
+  }
+  if (typeof ResizeObserver !== 'undefined') {
+    new ResizeObserver(syncSize).observe(canvas);
+  }
+  syncSize();
+
+  const gl = canvas.getContext('webgl') || canvas.getContext('experimental-webgl');
+  if (!gl) return;
+  const vs = `attribute vec2 a_position;
+varying vec2 v_texCoord;
+void main() {
+  v_texCoord = a_position * 0.5 + 0.5;
+  gl_Position = vec4(a_position, 0.0, 1.0);
+}`;
+  const fs = `precision highp float;
+uniform float u_time;
+uniform vec2 u_resolution;
+uniform vec2 u_mouse;
+
+varying vec2 v_texCoord;
+
+void main() {
+    vec2 uv = v_texCoord;
+    vec2 mouse = u_mouse / u_resolution;
+    
+    // Create a very subtle, slow-moving digital noise/grain
+    float grain = fract(sin(dot(uv + u_time * 0.01, vec2(12.9898, 78.233))) * 43758.5453);
+    
+    // Subtle horizontal scanline effect
+    float scanline = sin(uv.y * 800.0 + u_time * 2.0) * 0.02;
+    
+    // Very faint vertical grid lines
+    float grid = 0.0;
+    if (mod(uv.x * u_resolution.x, 100.0) < 1.0) grid = 0.05;
+    if (mod(uv.y * u_resolution.y, 100.0) < 1.0) grid = 0.05;
+    
+    vec3 color = vec3(0.066, 0.066, 0.066); // Dark primary-ish color
+    color += grain * 0.02;
+    color += scanline;
+    color += grid;
+    
+    // Mouse proximity highlight
+    float dist = distance(uv, mouse);
+    color += (1.0 - smoothstep(0.0, 0.3, dist)) * 0.03;
+
+    gl_FragColor = vec4(color, 0.4); // Semi-transparent for overlay use
+}`;
+  function cs(type, src) {
+    const s = gl.createShader(type);
+    gl.shaderSource(s, src);
+    gl.compileShader(s);
+    return s;
+  }
+  const prog = gl.createProgram();
+  gl.attachShader(prog, cs(gl.VERTEX_SHADER, vs));
+  gl.attachShader(prog, cs(gl.FRAGMENT_SHADER, fs));
+  gl.linkProgram(prog);
+  gl.useProgram(prog);
+  const buf = gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1, 1,-1, -1,1, 1,1]), gl.STATIC_DRAW);
+  const pos = gl.getAttribLocation(prog, 'a_position');
+  gl.enableVertexAttribArray(pos);
+  gl.vertexAttribPointer(pos, 2, gl.FLOAT, false, 0, 0);
+  const uTime = gl.getUniformLocation(prog, 'u_time');
+  const uRes = gl.getUniformLocation(prog, 'u_resolution');
+  const uMouse = gl.getUniformLocation(prog, 'u_mouse');
+
+  // u_mouse is in pixel coordinates matching u_resolution (ShaderToy convention).
+  // Shaders that need normalized coords should use: u_mouse / u_resolution.
+  let mouse = { x: canvas.width / 2, y: canvas.height / 2 };
+  window.addEventListener('mousemove', (event) => {
+    const rect = canvas.getBoundingClientRect();
+    if (rect.width && rect.height) {
+      const nx = (event.clientX - rect.left) / rect.width;
+      const ny = 1.0 - (event.clientY - rect.top) / rect.height;
+      mouse.x = nx * canvas.width;
+      mouse.y = ny * canvas.height;
+    }
+  });
+
+  function render(t) {
+    if (typeof ResizeObserver === 'undefined') syncSize();
+    gl.viewport(0, 0, canvas.width, canvas.height);
+    if (uTime) gl.uniform1f(uTime, t * 0.001);
+    if (uRes) gl.uniform2f(uRes, canvas.width, canvas.height);
+    if (uMouse) gl.uniform2f(uMouse, mouse.x, mouse.y);
+    gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+    requestAnimationFrame(render);
+  }
+  render(0);
+})();
+</script>
+</div>
+<!-- STITCH_SHADER_END:ANIMATION_2 -->
+<!-- Technical Markers -->
+<div class="absolute top-32 left-margin-desktop z-20 text-white/50 font-label-mono text-[10px] flex flex-col gap-1">
+<span>COORD: 34.0522° N</span>
+<span>ELEV: 240M</span>
+<div class="w-12 h-px bg-white/30 mt-2"></div>
+</div>
+<div class="absolute bottom-32 right-margin-desktop z-20 text-white/50 font-label-mono text-[10px] text-right flex flex-col items-end gap-1">
+<div class="w-12 h-px bg-white/30 mb-2"></div>
+<span>VER: 2.0.24</span>
+<span>SCANNING... ACTIVE</span>
+</div>
+<!-- Hero Content -->
+<div class="relative z-20 px-margin-desktop w-full grid grid-cols-12 gap-gutter">
+<div class="col-span-12 md:col-span-8 flex flex-col gap-8">
+<h1 class="font-display-xl text-display-xl text-white leading-tight uppercase">
+                    YOUR <span class="ml-16 md:ml-32 opacity-80">SHINE.</span>
+</h1>
+<div class="max-w-md flex flex-col gap-6 ml-2">
+<p class="font-headline-md text-headline-md text-white/90">It's Your Time to Shine.</p>
+<p class="font-body-lg text-body-lg text-white/70">A curated discovery of avant-garde silhouettes and architectural precision. Redefining high-fashion for the near-future landscape.</p>
+<div class="flex flex-wrap gap-4 mt-4">
+<button class="px-8 py-4 bg-white text-black font-label-mono text-label-mono rounded-none hover:scale-95 transition-transform duration-400">EXPLORE COLLECTION</button>
+<button class="px-8 py-4 border border-white text-white font-label-mono text-label-mono rounded-none hover:bg-white/10 transition-all duration-400">NEWEST PRODUCTS</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Scroll Indicator -->
+<div class="absolute bottom-12 left-1/2 -translate-x-1/2 z-20 flex flex-col items-center gap-4 text-white/60">
+<span class="font-label-mono text-label-mono tracking-[0.3em] uppercase">Scroll Down</span>
+<div class="w-px h-12 bg-white/30 relative overflow-hidden">
+<div class="absolute top-0 left-0 w-full h-1/2 bg-white animate-scroll"></div>
+</div>
+</div>
+</section>
+<!-- Categories Bento Grid -->
+<section class="py-section-gap px-margin-desktop bg-background">
+<div class="mb-16 flex justify-between items-end">
+<h2 class="font-headline-lg text-headline-lg uppercase leading-none">Collections<br/><span class="opacity-40">Archive</span></h2>
+<div class="font-label-mono text-label-mono opacity-60">SELECTED CATEGORIES / 001</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6 h-[800px]">
+<a class="group relative overflow-hidden md:col-span-2 md:row-span-2 border border-outline-variant/30" href="#">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="High-fashion photography of a model in a structured black blazer with exaggerated shoulders, standing in a stark, white minimalist space. The composition is editorial, utilizing high contrast and architectural lines. Post-luxury aesthetic with subtle micro-detailing on the fabric visible." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6sP3YlWyndpzNjvnXJgW6XVHXpGlpkad-9NV_dWYLnL95a62Jrk373vhca4mOznPadEoflOI8iEbpaW8SkcZhJlfxj3HJJ7n-W3poFwQO6kREi2xpxRGwqfupsFD_E-QHsVicQgWjm25EUvkJbwFPrTOOTTR7gjF-LV85LBeaP54GygSnxGa70LuMyNbAT7GQicutq3YfgrW20s8rtcVR-YsLS_VahMh-x7BIXE2muAZQ6I5damqB"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-8 left-8 text-white">
+<p class="font-label-mono text-label-mono mb-2 opacity-70">ESSENTIALS</p>
+<h3 class="font-headline-lg text-headline-lg uppercase">Fashion</h3>
+</div>
+<div class="absolute top-4 right-4 corner-bracket text-white opacity-0 group-hover:opacity-100 transition-opacity p-4"></div>
+</a>
+<a class="group relative overflow-hidden md:col-span-2 border border-outline-variant/30" href="#">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Close-up studio shot of a minimalist sculptural handbag crafted from matte grey leather with silver technical hardware. The bag is floating in a void of soft white light, casting a subtle shadow. The design is clean, futuristic, and emphasizes precision craftsmanship." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsyP3XKhyG1IuoagFxiI7XvXcmLwsa5_OTZ-0SUoWkGNlRQwMtyCViX7NTzVUbZHWqUG9GPH7w9_EwWxhvWl1l3lnUEeO19VWC7aMUNY-RRFKcO3WcdPnfFoOsUlWMBcUB9ArfEUeLZP-2wIuG6FOvSFx1O4SkprYVtMD7k6b3-oOhoX_Cbem2IBrm06hNdh7U4U8vS_gHgQoKQN6XVkOl2BuvBky6S4gEQug7-nSIbo9m1lJXiU8a"/>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition-all"></div>
+<div class="absolute top-8 left-8">
+<p class="font-label-mono text-label-mono mb-2 opacity-70">CARRY</p>
+<h3 class="font-headline-md text-headline-md uppercase">Bags</h3>
+</div>
+</a>
+<a class="group relative overflow-hidden border border-outline-variant/30" href="#">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Detailed shot of sleek, high-end technical footwear with translucent soles and modular geometric patterns. Set against a clean architectural concrete background with soft daylight. The shoes represent a blend of athletic performance and luxury fashion aesthetics." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2Os0-7k-eJ8E3ZdpZZkQA8OAoOR_nQ4L5U82VoDFOkIBhR-bHZzLkYhCB9ds04dKX_ijUpHIaYRQXxwAvP7psQ0t7wTQ0SUEKNAhvOss8PCCj91TOLR9disqLhP0fZuLw-_p5RO1G68p2AiwdIslqSBvKtkggbtBq185Q7wRkhdbPjYmPI-eIQu6jdV7a8Dh4mUwesEmkY-7TdxLOXNz6p_M60Dtzap7LXb-gzkuLiIVFU15lYpRG"/>
+<div class="absolute inset-0 bg-black/10"></div>
+<div class="absolute bottom-6 left-6">
+<h3 class="font-headline-md text-headline-md uppercase">Shoes</h3>
+</div>
+</a>
+<a class="group relative overflow-hidden border border-outline-variant/30" href="#">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Macro photography of architectural jewelry pieces, specifically a geometric silver ring with a minimalist cut. The lighting creates sharp highlights and deep shadows on the polished metal surfaces. Minimalist editorial style on a dark textured background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAivwWKbEeGNcJvV-RykSc3narSTVvBIJvCObzrQovUpwypmsb2LNseNa1xpZs2An17IY3XDhkK10sdb4zip58ytbXb-iJ-AkQLsAI4yos5QmupEgUA53y6D9s3qDNlEzQxvenhCBxh4fQDNBm5aoQv2wG8I9kkPAkTLlZ-7XCkcEWm2tVQiwA8OoAiJj6A5BlbxdfTFyJ1jBvWNOdkE-2EusVK9B9Spyu5atOTPZHY934LOOZ5Iq_Y"/>
+<div class="absolute inset-0 bg-black/10"></div>
+<div class="absolute bottom-6 left-6">
+<h3 class="font-headline-md text-headline-md uppercase">Jewelry</h3>
+</div>
+</a>
+</div>
+</section>
+<!-- Featured Products Grid -->
+<section class="py-section-gap px-margin-desktop">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-6 mb-20">
+<div>
+<span class="font-label-mono text-label-mono text-primary opacity-50 block mb-4">NEW ARRIVALS</span>
+<h2 class="font-display-xl text-headline-lg uppercase">Current Edit</h2>
+</div>
+<p class="font-body-md text-body-md max-w-sm opacity-60">A synthesis of technical innovation and timeless elegance, curated for the modern individual.</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-gutter gap-y-16">
+<!-- Product Cards -->
+<div class="group fade-up">
+<div class="relative aspect-[3/4] overflow-hidden bg-surface-container mb-6 border border-outline-variant/20">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Product shot of a structured unisex coat in a deep obsidian wool. The silhouette is sharp and minimalist. Background is a neutral off-white. Minimal studio lighting highlighting the high-quality texture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9Hbwu5udZy-65Gpmol73Yq_2JFpMdHRbSKH4X_eTmOjwW75cu-5_l_btjZPZGN4zJDULqLqj5Cv50zoSVWNK_UhNj5u9BEVx9c_H_mndnRESpVrDwrW5O4_rWC1A-qp6EMWMIl77VUwXbYHQoMlSSJwfCjfOtnNFpfF4Rq5MfSaRluZw0nSYGNP-0kvpsgG6PBEYuFPLtRblbfsxfGCDnwlVvwei9u_ctkzKkzZMvHjJ5ABrfEajV"/>
+<div class="absolute top-4 right-4 bg-white/80 backdrop-blur-md w-10 h-10 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity cursor-pointer">
+<span class="material-symbols-outlined text-sm">add</span>
+</div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h4 class="font-body-lg text-body-lg font-medium">Obsidian Structured Coat</h4>
+<p class="font-label-mono text-label-mono opacity-50 mt-1">FASHION / OUTERWEAR</p>
+</div>
+<span class="font-label-mono text-label-mono">$840</span>
+</div>
+</div>
+<div class="group fade-up" style="transition-delay: 100ms">
+<div class="relative aspect-[3/4] overflow-hidden bg-surface-container mb-6 border border-outline-variant/20">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Modern sculptural bag in a stark white leather with a unique asymmetric handle. Studio lighting with soft shadows. Post-luxury minimal aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAeBkYOghK3EUB70mFnSCMKfpsBqBCY3eR0-gMKawn-6JEcWIIGJjtBJWBiqLsgwxjZQCO3lBpdJ3B9jHewp9LjwaIhit7cVdVEZfllvHJLQZp2O3zXKJKGgMkQBH8BkaV2djXfjO8cjUjJc5DbsIDVbTZp6ClAzILRaAEfTYmHlWGIYwCBsSShSC6kgBYfcoQXFwi0p8l8dxzAAuemOZalTUEcd5VCKQ2XGZQEOHfkYeUZQqw4cBrd"/>
+<div class="absolute top-4 right-4 bg-white/80 backdrop-blur-md w-10 h-10 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity cursor-pointer">
+<span class="material-symbols-outlined text-sm">add</span>
+</div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h4 class="font-body-lg text-body-lg font-medium">Asymmetric Void Bag</h4>
+<p class="font-label-mono text-label-mono opacity-50 mt-1">BAGS / ACCESORIES</p>
+</div>
+<span class="font-label-mono text-label-mono">$520</span>
+</div>
+</div>
+<div class="group fade-up" style="transition-delay: 200ms">
+<div class="relative aspect-[3/4] overflow-hidden bg-surface-container mb-6 border border-outline-variant/20">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Minimalist technical boots in a matte black finish with architectural details. Clean lighting on a neutral grey background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBX8V6huFTVJi1P-ZdP5N6hlexpHlm-aC3fs9VfvlBL8gSBFK0Nr1UZk1w79DMaUHkxkAkRkflfrxIGdDZXzUl62bQ0tc-G5ASKK72i6DrODJ--D5dFWI3IyigYLMsv4u87nb5M0_OgrhGtBKjpr6bGSh4q_4kXrUR5D6X78ZCe9eHu1E16Gz4a_maZUOo7inTek0-ThIC1Fjlbj_7aO_7GW4_f-cCECKKhqHA0jn1CpLB4wRxeplx2"/>
+<div class="absolute top-4 right-4 bg-white/80 backdrop-blur-md w-10 h-10 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity cursor-pointer">
+<span class="material-symbols-outlined text-sm">add</span>
+</div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h4 class="font-body-lg text-body-lg font-medium">Monolith Tech Boot</h4>
+<p class="font-label-mono text-label-mono opacity-50 mt-1">SHOES / FOOTWEAR</p>
+</div>
+<span class="font-label-mono text-label-mono">$680</span>
+</div>
+</div>
+<!-- Row 2 -->
+<div class="group fade-up">
+<div class="relative aspect-[3/4] overflow-hidden bg-surface-container mb-6 border border-outline-variant/20">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A pair of silver geometric earrings with a brushed metallic finish. Macro photography, high detail, editorial lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfUMEHf_HwBCA1CeVPNLepcdQ-RhgNqpyLUanmjYGptPz-EdyTuZts0EDGm2ZWQ09QHTc_E-dN8zhEFYXpJPCmFAShP1b6vJn_TlDPZy7lxXrId-V1UWm6DiY-mJ50mlciFiJhrY5Q2bog716IMnLdEQs85o9xBsQ-gpU98IgMqzROhArdkMCcyoRV_dXW6bVDrfn3GscgU7mVgKinMttflZy-u5tua7WIrQmyE6UYI8Wj9IlNo35y"/>
+<div class="absolute top-4 right-4 bg-white/80 backdrop-blur-md w-10 h-10 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity cursor-pointer">
+<span class="material-symbols-outlined text-sm">add</span>
+</div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h4 class="font-body-lg text-body-lg font-medium">Orbital Silver Hoops</h4>
+<p class="font-label-mono text-label-mono opacity-50 mt-1">JEWELRY / ACCESORIES</p>
+</div>
+<span class="font-label-mono text-label-mono">$310</span>
+</div>
+</div>
+<div class="group fade-up" style="transition-delay: 100ms">
+<div class="relative aspect-[3/4] overflow-hidden bg-surface-container mb-6 border border-outline-variant/20">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Fine knit translucent top in a soft cream color. Minimalist styling on a model. Soft lighting, high-end editorial feel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0H0gRAYLgsVNHQmzs3HJJPJ8vjnU8reOO8jeE_Ifh7Oc5u7UZEwFzbCkAuNeAz257h5kXq4Dy_xfSuIPDLGhTHLVlTQL8at96FM6m_nOL3tWQGRRYoy1F_XsNNtyfnLBtUVzESCLaLWAXRrIdAB5dAxvdFVCCeTnfTlg9dhD_wwZ9K2Ebc4m-1vz0AJD42-x2_jozCCeC7-g5jrihTeGD_NpxfxbOEDTqyX7ViugwHXvHTYL2vMDZ"/>
+<div class="absolute top-4 right-4 bg-white/80 backdrop-blur-md w-10 h-10 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity cursor-pointer">
+<span class="material-symbols-outlined text-sm">add</span>
+</div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h4 class="font-body-lg text-body-lg font-medium">Ethereal Knit Layer</h4>
+<p class="font-label-mono text-label-mono opacity-50 mt-1">FASHION / TOPS</p>
+</div>
+<span class="font-label-mono text-label-mono">$420</span>
+</div>
+</div>
+<div class="group fade-up" style="transition-delay: 200ms">
+<div class="relative aspect-[3/4] overflow-hidden bg-surface-container mb-6 border border-outline-variant/20">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Modern geometric sunglasses with a dark smoke lens and thick black acetate frames. Shot on a white marble surface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuColMyf7r_-iPvzMi-Os3e4BHMHsvO-rjiAM-jkhvMsDDJht5xNlMNdHvdsYsl4woF9-N8p4hJ1C1aBNyKSWb7OiBa7KBjIYIawEy6jVhiK0eej1B6Q0p2vgcfYpGjj8RU5bXrVxLz-sjgiOKxhF6RTRkjMdIgyeAct3IUAfEGdUzQGRrEwfDt9nNTmQCPnmvYlvPsdumaJMGjNGw3KnPagk_XgR1jbAQCHl0OKPqZI72byGLn9CAj-"/>
+<div class="absolute top-4 right-4 bg-white/80 backdrop-blur-md w-10 h-10 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity cursor-pointer">
+<span class="material-symbols-outlined text-sm">add</span>
+</div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h4 class="font-body-lg text-body-lg font-medium">Horizon Shield Frames</h4>
+<p class="font-label-mono text-label-mono opacity-50 mt-1">FASHION / EYEWEAR</p>
+</div>
+<span class="font-label-mono text-label-mono">$290</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Campaign Banner -->
+<section class="w-full h-[819px] relative mt-section-gap group overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-[2s] group-hover:scale-105" data-alt="A full-width high-fashion editorial banner featuring multiple models in a choreographed pose against a brutalist concrete architecture. The models wear monochromatic white and black tech-wear garments. The mood is cold, cinematic, and sophisticated. The sky is a flat grey, emphasizing the architectural clarity and textures of the clothing." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBq3-uTwyA46QwzPuUKjuSpgn6cKpYmfiuqvCdfEHDKUfAMygUcZs7-TG5W0M5930GfFEPi4cj-Vo5P_ILi6_HFoIdbGGxAmXq65yw7G2t4KwPV9DUFCCjUfT4eNFc3kYTfiPKxPu9NvwbF4rWJmJjQjFKkyb3A1MFO8B1eCU0ht1R5JJDqhdH32Fvg1zWdTvBxqN2QoRNZBW9mmBE8WZ_yc1alXhIEHJNKNSAlJLOljkAiiILUAGda"/>
+<div class="absolute inset-0 bg-black/30 flex flex-col items-center justify-center text-white text-center p-8">
+<p class="font-label-mono text-label-mono tracking-[0.5em] mb-8 uppercase">Campaign 04: The Void</p>
+<h2 class="font-display-xl text-[6vw] leading-[1] uppercase max-w-4xl">Silent Precision</h2>
+<button class="mt-12 px-10 py-5 bg-white text-black font-label-mono text-label-mono hover:scale-95 transition-transform duration-400">VIEW CAMPAIGN</button>
+</div>
+<!-- Technical HUD bits -->
+<div class="absolute top-8 left-8 corner-bracket w-24 h-24 text-white/40"></div>
+<div class="absolute bottom-8 right-8 corner-bracket w-24 h-24 text-white/40 rotate-180"></div>
+</section>
+<!-- Recommended Scroll -->
+<section class="py-section-gap bg-surface-container-low overflow-hidden">
+<div class="px-margin-desktop mb-12 flex justify-between items-center">
+<h3 class="font-headline-lg text-headline-lg uppercase">Recommended</h3>
+<div class="flex gap-4">
+<button class="w-12 h-12 rounded-full border border-outline/20 flex items-center justify-center hover:bg-white transition-colors" onclick="document.getElementById('rec-scroll').scrollBy({left: -400, behavior: 'smooth'})">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<button class="w-12 h-12 rounded-full border border-outline/20 flex items-center justify-center hover:bg-white transition-colors" onclick="document.getElementById('rec-scroll').scrollBy({left: 400, behavior: 'smooth'})">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="horizontal-scroll flex gap-8 overflow-x-auto px-margin-desktop pb-12 snap-x snap-mandatory" id="rec-scroll">
+<!-- Items -->
+<div class="min-w-[300px] md:min-w-[400px] snap-start">
+<div class="aspect-square bg-white border border-outline-variant/20 mb-4 overflow-hidden group">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-all" data-alt="A minimalist white t-shirt with subtle geometric embroidery on the chest. High-end fabric texture visible. Shot on a pale wood background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCw8bbzCcJpERq_7L43-kvxPXGBs5bPQmeg63Hrq1u1LMRtN5lrL4anSMBl1AjdLIU2SztXw9ymuk5oDaG5KEYHiSoxmnydXbI5XWu84utMgfy1nFeWYU5Dt5ZlvKfKd2SXFxMUmAUyE9dnmXUbjNWq-FsB1ar8AcgjDVw8fNNbbXNmnLA7Us0svT9w7ng9S8k4kcutEz2RWY9QkBsuFUtl-1bzQOwzJrYHzTpRRTQMLIdFW9dfXpBg"/>
+</div>
+<h4 class="font-body-md font-medium">Textured Base Layer</h4>
+<p class="font-label-mono text-[10px] opacity-40">$180</p>
+</div>
+<div class="min-w-[300px] md:min-w-[400px] snap-start">
+<div class="aspect-square bg-white border border-outline-variant/20 mb-4 overflow-hidden group">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-all" data-alt="Sleek black technical trousers with multiple hidden pockets and a tapered silhouette. Set against a clean studio floor." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYsESbRm755IhROKxy0B0R-WFHqIakMCNn6lzzXUpWf04XEpS6xpy5BzSJaxvVaqAMy2ZSJmQR0-oKRZCVH86qyFHcxrVdOKlf5riFsPbcVF3JGAUeqDgs573qlZEQifzpYhdfF2I-xtnpZANb3wJZN_-y-otCfMZ8yH1sc_pfyAr4FsIz7JgEcF1mMx2gguf3zutkPRLZplEL-X9x4lTRk05Zwxjo2EgV9YaJEkC4yGOqU5sWgqdi"/>
+</div>
+<h4 class="font-body-md font-medium">Aero Tapered Pant</h4>
+<p class="font-label-mono text-[10px] opacity-40">$450</p>
+</div>
+<div class="min-w-[300px] md:min-w-[400px] snap-start">
+<div class="aspect-square bg-white border border-outline-variant/20 mb-4 overflow-hidden group">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-all" data-alt="A minimal leather wallet in a deep navy blue with silver foil branding. Close up details of stitching and edge paint." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3EYoKSQqdqb7CS32UrayMTu-zVPFtxE80rCj3R1Ry1D_FYV93xiAFlaxBVXTNZTz8PdxKAcfij8MkJInGQZuTHodKWtaHkA6I_xo1LWf9rLSRb-sEvXoxNSMo8sFXrUfSRtn-uyXaQLaidmAsM5n84PvcdeMwy3QAIyZQkiIeOG_JbRXPSanh_L3Vc5VoV33P0uVK2pFdzRbcKyXqaO0_so_eGKuroR-LN0FOl_DMGuxg450JNYmR"/>
+</div>
+<h4 class="font-body-md font-medium">Lumi Card Holder</h4>
+<p class="font-label-mono text-[10px] opacity-40">$120</p>
+</div>
+<div class="min-w-[300px] md:min-w-[400px] snap-start">
+<div class="aspect-square bg-white border border-outline-variant/20 mb-4 overflow-hidden group">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-all" data-alt="Oversized wool sweater in an oatmeal color with a unique ribbed pattern on the sleeves. High-key lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwDsTey1uxOY1bWjImIvev6uWhHxkeP9t_6IXZf-4W4zPXa1tSqE3_4LfkdJJSZplwG-tcwO3yCpKhPXXH3pVNEOXrEjxcSoAsE3Q4lK_WwE4OQpixlZ4mGJQUjwkrz-VRJ6LGdEE01o9GkrvGKtkAmMks2EYy_-UQ210w-PawaV0F5XwY8WXB6KPvx_5HZnwZ-Q0sbBQ9AZGokbo_XMhMtAyJ8myZDXEsgGmDdE-mJWiNxym7Psjp"/>
+</div>
+<h4 class="font-body-md font-medium">Structural Rib Knit</h4>
+<p class="font-label-mono text-[10px] opacity-40">$560</p>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-tertiary text-on-tertiary w-full mt-section-gap border-t border-outline/20">
+<div class="flex flex-col md:flex-row justify-between items-start px-margin-desktop py-section-gap max-w-full">
+<div class="flex flex-col gap-8 mb-12 md:mb-0">
+<div class="font-headline-md text-headline-md font-black text-on-tertiary uppercase tracking-tighter">Your Shine</div>
+<p class="font-body-lg text-body-lg max-w-xs opacity-60">Curating the future of luxury discovery. Precision-engineered style for the discerning individual.</p>
+<div class="flex gap-6">
+<a class="font-label-mono text-label-mono opacity-60 hover:opacity-100 transition-opacity" href="#">INSTAGRAM</a>
+<a class="font-label-mono text-label-mono opacity-60 hover:opacity-100 transition-opacity" href="#">TWITTER</a>
+<a class="font-label-mono text-label-mono opacity-60 hover:opacity-100 transition-opacity" href="#">TIKTOK</a>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-x-20 gap-y-12 w-full md:w-auto">
+<div class="flex flex-col gap-4">
+<span class="font-label-mono text-label-mono text-white mb-2">COLLECTIONS</span>
+<a class="font-label-mono text-label-mono text-on-tertiary/60 hover:text-on-tertiary transition-colors" href="#">Fashion</a>
+<a class="font-label-mono text-label-mono text-on-tertiary/60 hover:text-on-tertiary transition-colors" href="#">Bags</a>
+<a class="font-label-mono text-label-mono text-on-tertiary/60 hover:text-on-tertiary transition-colors" href="#">Shoes</a>
+<a class="font-label-mono text-label-mono text-on-tertiary/60 hover:text-on-tertiary transition-colors" href="#">Jewelry</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-label-mono text-label-mono text-white mb-2">LEGAL</span>
+<a class="font-label-mono text-label-mono text-on-tertiary/60 hover:text-on-tertiary transition-colors" href="#">Newsletter</a>
+<a class="font-label-mono text-label-mono text-on-tertiary/60 hover:text-on-tertiary transition-colors" href="#">Privacy</a>
+<a class="font-label-mono text-label-mono text-on-tertiary/60 hover:text-on-tertiary transition-colors" href="#">Terms</a>
+<a class="font-label-mono text-label-mono text-on-tertiary/60 hover:text-on-tertiary transition-colors" href="#">Shipping</a>
+</div>
+</div>
+<div class="flex flex-col gap-6 w-full md:w-80 mt-16 md:mt-0">
+<span class="font-label-mono text-label-mono text-white">NEWSLETTER</span>
+<div class="relative group">
+<input class="w-full bg-transparent border-b border-white/20 py-4 font-label-mono text-label-mono text-white placeholder:text-white/30 focus:outline-none focus:border-white transition-all" placeholder="ENTER YOUR EMAIL" type="email"/>
+<button class="absolute right-0 top-1/2 -translate-y-1/2 font-label-mono text-label-mono hover:underline">JOIN</button>
+</div>
+<p class="text-[10px] opacity-40 font-label-mono uppercase">Subscribe to receive campaign updates and exclusive access to archive releases.</p>
+</div>
+</div>
+<div class="px-margin-desktop py-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4">
+<span class="font-label-mono text-label-mono opacity-40">© 2024 Your Shine. All Rights Reserved.</span>
+<span class="font-label-mono text-label-mono opacity-40">BUILT FOR THE FUTURE</span>
+</div>
+</footer>
+<script>
+        // Intersection Observer for fade-up animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+        // Navigation scroll behavior
+        let lastScroll = 0;
+        const nav = document.getElementById('main-nav');
+
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+            
+            if (currentScroll > 100) {
+                nav.classList.add('bg-white/80', 'py-3');
+                nav.classList.remove('py-4');
+                nav.classList.remove('text-white');
+            } else {
+                nav.classList.remove('bg-white/80', 'py-3');
+                nav.classList.add('py-4');
+            }
+
+            lastScroll = currentScroll;
+        });
+
+        // Horizontal scroll with mouse wheel (optional enhancement)
+        const scrollContainer = document.getElementById('rec-scroll');
+        scrollContainer.addEventListener('wheel', (evt) => {
+            if (evt.deltaY !== 0) {
+                evt.preventDefault();
+                scrollContainer.scrollLeft += evt.deltaY;
+            }
+        });
+    </script>
+</body></html>

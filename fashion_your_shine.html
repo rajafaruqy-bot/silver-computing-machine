@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Fashion | Your Shine</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Hanken+Grotesk:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@100..900&family=JetBrains+Mono:wght@100..900&family=Syne:wght@100..900&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "outline-variant": "#c4c7c7",
+                    "on-background": "#1c1b1b",
+                    "surface-dim": "#ddd9d8",
+                    "on-surface-variant": "#444748",
+                    "primary-container": "#1c1b1b",
+                    "inverse-on-surface": "#f4f0ef",
+                    "inverse-surface": "#313030",
+                    "background": "#fdf8f8",
+                    "secondary-container": "#e1dfdf",
+                    "on-primary-container": "#858383",
+                    "on-tertiary-container": "#838484",
+                    "tertiary-fixed": "#e2e2e2",
+                    "on-primary-fixed-variant": "#474646",
+                    "surface-container": "#f1edec",
+                    "on-secondary-container": "#626262",
+                    "on-error-container": "#93000a",
+                    "on-tertiary-fixed": "#1a1c1c",
+                    "error": "#ba1a1a",
+                    "tertiary": "#000000",
+                    "surface-container-high": "#ebe7e6",
+                    "primary-fixed": "#e5e2e1",
+                    "tertiary-container": "#1a1c1c",
+                    "surface-container-low": "#f7f3f2",
+                    "inverse-primary": "#c8c6c5",
+                    "on-error": "#ffffff",
+                    "secondary-fixed-dim": "#c7c6c6",
+                    "on-secondary-fixed": "#1b1c1c",
+                    "surface-variant": "#e5e2e1",
+                    "primary": "#000000",
+                    "primary-fixed-dim": "#c8c6c5",
+                    "outline": "#747878",
+                    "surface-bright": "#fdf8f8",
+                    "surface": "#fdf8f8",
+                    "on-surface": "#1c1b1b",
+                    "on-secondary-fixed-variant": "#464747",
+                    "on-tertiary-fixed-variant": "#454747",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-highest": "#e5e2e1",
+                    "tertiary-fixed-dim": "#c6c6c6",
+                    "on-primary-fixed": "#1c1b1b",
+                    "secondary": "#5e5e5e",
+                    "on-primary": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "surface-tint": "#5f5e5e",
+                    "on-secondary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "secondary-fixed": "#e4e2e2"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-desktop": "64px",
+                    "gutter": "24px",
+                    "margin-mobile": "20px",
+                    "unit": "4px",
+                    "section-gap": "120px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Syne"],
+                    "label-dot": ["JetBrains Mono"],
+                    "display-xl-mobile": ["Syne"],
+                    "label-mono": ["JetBrains Mono"],
+                    "headline-lg": ["Syne"],
+                    "display-xl": ["Syne"],
+                    "body-lg": ["Hanken Grotesk"],
+                    "body-md": ["Hanken Grotesk"]
+            },
+            "fontSize": {
+                    "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                    "label-dot": ["10px", {"lineHeight": "1.0", "fontWeight": "400"}],
+                    "display-xl-mobile": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "label-mono": ["11px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "500"}],
+                    "headline-lg": ["40px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "display-xl": ["80px", {"lineHeight": "1.0", "letterSpacing": "-0.04em", "fontWeight": "800"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "body-md": ["15px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            font-size: 20px;
+        }
+        .reveal-text {
+            clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
+        }
+        .technical-crosshair::before,
+        .technical-crosshair::after {
+            content: '';
+            position: absolute;
+            background: #111111;
+            opacity: 0.2;
+        }
+        .technical-crosshair::before { width: 1px; height: 10px; }
+        .technical-crosshair::after { width: 10px; height: 1px; }
+        
+        .product-image-container:hover img {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/60 backdrop-blur-xl border-b border-outline-variant/30 flex justify-between items-center px-margin-desktop py-4 transition-all duration-500">
+<div class="font-headline-md text-headline-md font-bold tracking-tighter text-primary">Your Shine</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary transition-colors duration-400" href="#">Home</a>
+<a class="font-label-mono text-label-mono text-primary border-b border-primary pb-1" href="#">Fashion</a>
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary transition-colors duration-400" href="#">Bags</a>
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary transition-colors duration-400" href="#">Shoes</a>
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary transition-colors duration-400" href="#">Jewelry</a>
+</div>
+<div class="flex items-center gap-6">
+<button class="hover:scale-95 transition-transform duration-400 ease-out">
+<span class="material-symbols-outlined">shopping_bag</span>
+</button>
+<div class="hidden lg:flex items-center gap-3">
+<a class="font-label-mono text-[10px] tracking-widest uppercase py-2 px-4 border border-primary text-primary hover:bg-primary hover:text-on-primary transition-all duration-400" href="#">TikTok Shop</a>
+<a class="font-label-mono text-[10px] tracking-widest uppercase py-2 px-4 bg-primary text-on-primary hover:opacity-80 transition-all duration-400" href="#">Shopee</a>
+</div>
+</div>
+</nav>
+<main class="pt-32">
+<!-- Editorial Header -->
+<header class="px-margin-desktop max-w-screen-2xl mx-auto mb-section-gap relative">
+<!-- Decorative Micro-detail -->
+<div class="absolute -left-4 top-0 technical-crosshair"></div>
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-8">
+<div class="max-w-2xl">
+<span class="font-label-mono text-label-mono text-outline uppercase tracking-[0.2em] mb-4 block">Collection 2024 / FW</span>
+<h1 class="font-headline-lg text-[64px] md:text-[80px] leading-tight tracking-tighter mb-6 reveal-text">Fashion</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed opacity-70">
+                        A curation of avant-garde silhouettes and timeless precision. Our fashion editorial explores the intersection of architectural structure and fluid movement, defining a new era of high-end minimalism.
+                    </p>
+</div>
+<div class="flex flex-col items-end gap-2">
+<span class="font-label-mono text-[10px] text-outline">EDITION_01 // 06 ITEMS</span>
+<div class="w-32 h-[1px] bg-outline-variant"></div>
+</div>
+</div>
+</header>
+<!-- Product Grid -->
+<section class="px-margin-desktop max-w-screen-2xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-gutter gap-y-16">
+<!-- Product 1 -->
+<div class="group relative flex flex-col border border-outline-variant/30 overflow-hidden">
+<div class="relative product-image-container aspect-[3/4] overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover transition-transform duration-700 ease-out" data-alt="A high-fashion editorial photograph of a minimalist structured black blazer with sharp lapels, styled on a model in a stark white studio with dramatic shadows. The aesthetic is clean, monochrome, and luxurious, emphasizing the texture of high-quality wool fabric and architectural tailoring." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVQUJnYkN__-5SRE6PLdLYjLwDmxIirfDiSPa7mQunKH4qFK4RKBS9CUZaYURKEjcKA8ffuPioHF6ouZFqiDslSH6cXzDBoxXibxL0bzkLsfxv7JeJWsnKzNA9wuQ7sB4T7-bEac8uHTdhNKcJFr1_KzN1_52d47vk-BklCxou0h770ue8DtAA-ou3k7ixPJMjMVwOgqVPkZ4rdbPKmR6mWlkitPyt4J2qjl8uU37lGpg1DsBCQSzz"/>
+<button class="absolute top-4 right-4 w-10 h-10 bg-white/80 backdrop-blur-md rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<span class="material-symbols-outlined text-primary text-sm">add</span>
+</button>
+<div class="absolute bottom-4 left-4">
+<span class="bg-primary text-on-primary px-2 py-1 font-label-mono text-[9px] tracking-tighter">NEW ARRIVAL</span>
+</div>
+</div>
+<div class="p-6 flex flex-col gap-4">
+<div class="flex justify-between items-start">
+<div>
+<span class="font-label-mono text-[10px] text-outline mb-1 block">YS-FSH-001</span>
+<h3 class="font-headline-md text-headline-md">Structured Blazer</h3>
+</div>
+<span class="font-label-mono text-lg">$420</span>
+</div>
+<div class="grid grid-cols-2 gap-2 mt-4">
+<a class="flex items-center justify-center py-3 border border-primary text-primary font-label-mono text-[10px] uppercase hover:bg-primary hover:text-on-primary transition-all duration-300 active:scale-95" href="#">TikTok Shop</a>
+<a class="flex items-center justify-center py-3 bg-primary text-on-primary font-label-mono text-[10px] uppercase hover:opacity-90 transition-all duration-300 active:scale-95" href="#">Shopee</a>
+</div>
+</div>
+</div>
+<!-- Product 2 -->
+<div class="group relative flex flex-col border border-outline-variant/30 overflow-hidden lg:mt-12">
+<div class="relative product-image-container aspect-[3/4] overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover transition-transform duration-700 ease-out" data-alt="Professional studio shot of wide-leg ivory trousers made from heavy silk. The garment is draped elegantly, shown in a high-key lighting environment that highlights the smooth texture and precise pleating. Minimalist fashion photography style for a luxury boutique." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAeWq-t5Yri-qw9wtvbaC6Vrt9pSdNKN4zvHfwmpDx5rOedBDBgIPkoATVDRsG90lIxFFBXf1yTNolaHLgw4hmDOJZ7lUnnlyYeyHoVjPz4Kw7A71xFFA74dL2c-Xp7Kx15On1ukJU0c78LcZT74fJqVmqE3icUC-lMr2BfBEgqYLevxLnAwJdZapi84yLvIuxxmrSNIsQQfa00X0wKT_FNPm4xnIsZ9hgwMA6ElgecPBiY-6093W87"/>
+<button class="absolute top-4 right-4 w-10 h-10 bg-white/80 backdrop-blur-md rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<span class="material-symbols-outlined text-primary text-sm">add</span>
+</button>
+</div>
+<div class="p-6 flex flex-col gap-4">
+<div class="flex justify-between items-start">
+<div>
+<span class="font-label-mono text-[10px] text-outline mb-1 block">YS-FSH-002</span>
+<h3 class="font-headline-md text-headline-md">Silk Wide Trousers</h3>
+</div>
+<span class="font-label-mono text-lg">$280</span>
+</div>
+<div class="grid grid-cols-2 gap-2 mt-4">
+<a class="flex items-center justify-center py-3 border border-primary text-primary font-label-mono text-[10px] uppercase hover:bg-primary hover:text-on-primary transition-all duration-300 active:scale-95" href="#">TikTok Shop</a>
+<a class="flex items-center justify-center py-3 bg-primary text-on-primary font-label-mono text-[10px] uppercase hover:opacity-90 transition-all duration-300 active:scale-95" href="#">Shopee</a>
+</div>
+</div>
+</div>
+<!-- Product 3 -->
+<div class="group relative flex flex-col border border-outline-variant/30 overflow-hidden">
+<div class="relative product-image-container aspect-[3/4] overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover transition-transform duration-700 ease-out" data-alt="Cinematic fashion shot of a dark charcoal asymmetric knit sweater with unique technical detailing at the cuffs. The lighting is moody and low-key, emphasizing the premium knit texture. High-end magazine aesthetic, post-luxury minimalist vibe." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIz-E3VQVMW8fvUQdUR8HRWFnkJjd9s7gl-ScoRYupZ351X7xNdCARCyjpGzHlBJtkf_W0B3fQrdGeP8EbelE3qLeFPfalbXYrUlHD76zYXyDqCgJQjN-OROWoOrj1eGWwIghshs57wcvuRlkQ1fW1aYlKZxZjJmtAJ1jHhkvYMRhQktNK1dnQCxHAqJZbpVec2Fu0QWr9vyOlCYBYtjpaPdBe2F3xnIIcqbF-DkoyOSmk_DT476G7"/>
+<button class="absolute top-4 right-4 w-10 h-10 bg-white/80 backdrop-blur-md rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<span class="material-symbols-outlined text-primary text-sm">add</span>
+</button>
+</div>
+<div class="p-6 flex flex-col gap-4">
+<div class="flex justify-between items-start">
+<div>
+<span class="font-label-mono text-[10px] text-outline mb-1 block">YS-FSH-003</span>
+<h3 class="font-headline-md text-headline-md">Asymmetric Knit</h3>
+</div>
+<span class="font-label-mono text-lg">$310</span>
+</div>
+<div class="grid grid-cols-2 gap-2 mt-4">
+<a class="flex items-center justify-center py-3 border border-primary text-primary font-label-mono text-[10px] uppercase hover:bg-primary hover:text-on-primary transition-all duration-300 active:scale-95" href="#">TikTok Shop</a>
+<a class="flex items-center justify-center py-3 bg-primary text-on-primary font-label-mono text-[10px] uppercase hover:opacity-90 transition-all duration-300 active:scale-95" href="#">Shopee</a>
+</div>
+</div>
+</div>
+<!-- Product 4 -->
+<div class="group relative flex flex-col border border-outline-variant/30 overflow-hidden">
+<div class="relative product-image-container aspect-[3/4] overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover transition-transform duration-700 ease-out" data-alt="Detail shot of a minimalist white poplin shirt with a concealed placket and sculptural collar. Photographed in a bright, ethereal light-mode environment. The focus is on the crisp cotton fabric and the precision of the construction." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_28NvUsXLOl8y-5hQSnV2_k9C8EUnfck5OBYR_gAgaBk2u4I0mI8LWw90zglejCXLhxT_41Ntr6Jjbx_qSWYqjc3iq6c-qimBEiqNH-mkdIFTV1BCwDNZ4W2uL80bD64_x9mv8NykDY53mbuK86ybjse0lU0PMXg2zPEWeboFh2ByerNASD9Lt3SMFsvRwol3qOhHA0ig61IcLprrM6isXQbtFYW3hlncZPqSTb3QR7u-GFh3oxVc"/>
+<button class="absolute top-4 right-4 w-10 h-10 bg-white/80 backdrop-blur-md rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<span class="material-symbols-outlined text-primary text-sm">add</span>
+</button>
+</div>
+<div class="p-6 flex flex-col gap-4">
+<div class="flex justify-between items-start">
+<div>
+<span class="font-label-mono text-[10px] text-outline mb-1 block">YS-FSH-004</span>
+<h3 class="font-headline-md text-headline-md">Sculptural Shirt</h3>
+</div>
+<span class="font-label-mono text-lg">$195</span>
+</div>
+<div class="grid grid-cols-2 gap-2 mt-4">
+<a class="flex items-center justify-center py-3 border border-primary text-primary font-label-mono text-[10px] uppercase hover:bg-primary hover:text-on-primary transition-all duration-300 active:scale-95" href="#">TikTok Shop</a>
+<a class="flex items-center justify-center py-3 bg-primary text-on-primary font-label-mono text-[10px] uppercase hover:opacity-90 transition-all duration-300 active:scale-95" href="#">Shopee</a>
+</div>
+</div>
+</div>
+<!-- Product 5 -->
+<div class="group relative flex flex-col border border-outline-variant/30 overflow-hidden lg:mt-12">
+<div class="relative product-image-container aspect-[3/4] overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover transition-transform duration-700 ease-out" data-alt="A longline wool coat in camel beige, showcasing a sharp silhouette and minimal hardware. Elegant, architectural tailoring in a high-fashion photography style. Studio setting with soft global illumination and clean lines." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnqNToMeDeg97tGFfNMAXhTkq-VuMd1_MAkNudfCoFE5JZZz2D_2QKQJteHYWg498oJNjH7wjM9Ju3MZPgMbwP29SR6EJgaOqKdpDzFJg9ib790uLfi36JtAEXhfyejnUj0mZ9PxKzWjjy-gLavxt0oszMf9NoZgNVvQ4b930M_aQ4nSsxPM8ufdTLeMUs7yN1VvNhkITv47DCfG3d3BK5WwJnI1H8ltpRYoVX8JkeC3jnOZiggX-y"/>
+<button class="absolute top-4 right-4 w-10 h-10 bg-white/80 backdrop-blur-md rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<span class="material-symbols-outlined text-primary text-sm">add</span>
+</button>
+</div>
+<div class="p-6 flex flex-col gap-4">
+<div class="flex justify-between items-start">
+<div>
+<span class="font-label-mono text-[10px] text-outline mb-1 block">YS-FSH-005</span>
+<h3 class="font-headline-md text-headline-md">Longline Wool Coat</h3>
+</div>
+<span class="font-label-mono text-lg">$650</span>
+</div>
+<div class="grid grid-cols-2 gap-2 mt-4">
+<a class="flex items-center justify-center py-3 border border-primary text-primary font-label-mono text-[10px] uppercase hover:bg-primary hover:text-on-primary transition-all duration-300 active:scale-95" href="#">TikTok Shop</a>
+<a class="flex items-center justify-center py-3 bg-primary text-on-primary font-label-mono text-[10px] uppercase hover:opacity-90 transition-all duration-300 active:scale-95" href="#">Shopee</a>
+</div>
+</div>
+</div>
+<!-- Product 6 -->
+<div class="group relative flex flex-col border border-outline-variant/30 overflow-hidden">
+<div class="relative product-image-container aspect-[3/4] overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover transition-transform duration-700 ease-out" data-alt="Modern black midi dress with clean geometric cutouts. The fabric is a high-tech scuba-like material. Photographed in a futuristic, minimal space with cold white lighting and architectural shadows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDpTD8osNZhA1P4Xm4GyvrmB2R8AUNzpWm5jQZN-QbJUibzPrZ38FUur56t8hZpdZzAKufqUdmJxfdXjptjDpB7sPI69hS1_7h_5hVJGe5Q28UTYkiJWKlyCIKg5h-2AG0M1SgwikQsdOM-6Oev28dO9bsZ6CcaB-speRFdFVJaRvnytGlKeBJRtRwwWtHyGCyzlIKYps4eiynp3SjgYXwG23z3FGCTT_aU2rtQJ0oNzrkyR5PWtIxZ"/>
+<button class="absolute top-4 right-4 w-10 h-10 bg-white/80 backdrop-blur-md rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<span class="material-symbols-outlined text-primary text-sm">add</span>
+</button>
+</div>
+<div class="p-6 flex flex-col gap-4">
+<div class="flex justify-between items-start">
+<div>
+<span class="font-label-mono text-[10px] text-outline mb-1 block">YS-FSH-006</span>
+<h3 class="font-headline-md text-headline-md">Cut-out Midi Dress</h3>
+</div>
+<span class="font-label-mono text-lg">$380</span>
+</div>
+<div class="grid grid-cols-2 gap-2 mt-4">
+<a class="flex items-center justify-center py-3 border border-primary text-primary font-label-mono text-[10px] uppercase hover:bg-primary hover:text-on-primary transition-all duration-300 active:scale-95" href="#">TikTok Shop</a>
+<a class="flex items-center justify-center py-3 bg-primary text-on-primary font-label-mono text-[10px] uppercase hover:opacity-90 transition-all duration-300 active:scale-95" href="#">Shopee</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Load More -->
+<div class="mt-section-gap flex flex-col items-center justify-center gap-8 relative">
+<div class="absolute left-1/2 -translate-x-1/2 top-0 w-[1px] h-20 bg-outline-variant/50"></div>
+<button class="mt-24 group relative overflow-hidden px-12 py-5 border border-primary text-primary font-label-mono text-label-mono tracking-[0.2em] uppercase hover:text-on-primary transition-colors duration-500">
+<span class="relative z-10">Load More Fashion</span>
+<div class="absolute inset-0 bg-primary translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-out"></div>
+</button>
+<span class="font-label-mono text-[9px] text-outline opacity-50">DISPLAYING 06 OF 48 ARTICLES</span>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-section-gap bg-tertiary border-t border-outline/20 flex flex-col md:flex-row justify-between items-start px-margin-desktop py-section-gap max-w-full">
+<div class="flex flex-col gap-8">
+<div class="font-headline-md text-headline-md font-black text-on-tertiary">Your Shine</div>
+<p class="max-w-xs font-body-md text-on-tertiary/60 leading-relaxed">
+                Elevating the everyday through curated aesthetics and technical precision.
+            </p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-12 mt-12 md:mt-0">
+<div class="flex flex-col gap-4">
+<span class="font-label-mono text-label-mono text-on-tertiary font-bold">Newsletter</span>
+<a class="font-body-md text-on-tertiary/60 hover:text-on-tertiary transition-colors" href="#">Subscribe</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-label-mono text-label-mono text-on-tertiary font-bold">Privacy</span>
+<a class="font-body-md text-on-tertiary/60 hover:text-on-tertiary transition-colors" href="#">Policy</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-label-mono text-label-mono text-on-tertiary font-bold">Terms</span>
+<a class="font-body-md text-on-tertiary/60 hover:text-on-tertiary transition-colors" href="#">Conditions</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-label-mono text-label-mono text-on-tertiary font-bold">Collections</span>
+<a class="font-body-md text-on-tertiary/60 hover:text-on-tertiary transition-colors" href="#">FW 2024</a>
+</div>
+</div>
+<div class="w-full md:w-auto mt-12 md:mt-0 pt-8 md:pt-0 border-t border-on-tertiary/10 md:border-t-0">
+<span class="font-label-mono text-[10px] text-on-tertiary/40">© 2024 Your Shine. All Rights Reserved.</span>
+</div>
+</footer>
+<script>
+        // Micro-interactions and scroll effects
+        document.addEventListener('DOMContentLoaded', () => {
+            const reveals = document.querySelectorAll('.reveal-text');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('animate-reveal');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            reveals.forEach(el => observer.observe(el));
+
+            // Floating micro-dots interaction
+            const grid = document.querySelector('main');
+            window.addEventListener('mousemove', (e) => {
+                const x = e.clientX / window.innerWidth;
+                const y = e.clientY / window.innerHeight;
+                // Subtle perspective shifts or background movements could go here
+            });
+        });
+    </script>
+</body></html>
